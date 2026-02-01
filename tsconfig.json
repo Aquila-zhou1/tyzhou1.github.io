@@ -1,0 +1,13 @@
+// tsconfig.json
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "target": "ESNext",
+    "module": "ESNext",        // <-- change this to "es2020" | "es2022" | "esnext" | "node16" | "node18" etc.
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "dom"]
+  }
+}
